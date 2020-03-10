@@ -1,0 +1,1 @@
+<a href="https://www.aliyun.com/product/amqp?spm=5176.234368.1278132.8.1743db25brEOTe" target="view_window">`阿里云消息队列AMQP（RabbitMQ）`</a>
